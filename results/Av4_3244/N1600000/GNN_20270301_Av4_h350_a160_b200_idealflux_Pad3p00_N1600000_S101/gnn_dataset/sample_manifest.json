@@ -1,0 +1,102 @@
+{
+  "CG": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "altitude_km": 350.0,
+  "attitude_deg": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "case_id": "af7cebc66a778a2d",
+  "case_name": "GNN_20270301_Av4_h350_a160_b200_idealflux_Pad3p00_N1600000_S101",
+  "dataset_type": "force_only_gnn_training_sample",
+  "density_kg_m3": 6.728292901382114e-12,
+  "exporter": "runners/gnn_dataset_export.py",
+  "feature_order": [
+    "centroid_x",
+    "centroid_y",
+    "centroid_z",
+    "normal_x",
+    "normal_y",
+    "normal_z",
+    "area",
+    "component_body",
+    "component_sailWall",
+    "component_solar",
+    "freestream_vx",
+    "freestream_vy",
+    "freestream_vz"
+  ],
+  "freestream_velocity_m_s": [
+    7141.663917972904,
+    -2442.592916808851,
+    -889.0311161478837
+  ],
+  "geometry_alias": "Av4_3244",
+  "geometry_id": "satella-v3-adcs-curvature-A-v4",
+  "geometry_sha256": "94735a1dcf4a533fcecc90e1ee6ae9a10b83329fcf37a356e3a4939d8eafb9a4",
+  "inference_run": false,
+  "particle_count": 1600000,
+  "random_seed": 101,
+  "schema_version": 1,
+  "semantic_map_sha256": "9a76adc23b34bebb80449513d8ac53b3ad45cd20577db7e264b22f73bb7871d3",
+  "source_plane": {
+    "area_m2": 96.57712742488528,
+    "axis1": [
+      0.1235316738293747,
+      -0.0,
+      0.9923406298045611
+    ],
+    "axis2": [
+      -0.31893213071345466,
+      -0.9469456279049849,
+      0.03970231467068053
+    ],
+    "center_m": [
+      -1.6486761340970706,
+      0.5261385248655024,
+      0.19149876215209494
+    ],
+    "characteristic_length_m": 1.4100000000000028,
+    "geometry_coverage_status": "PASS",
+    "height_m": 9.79551226747676,
+    "normal": [
+      0.9396926207859083,
+      -0.3213938048432699,
+      -0.11697777844051102
+    ],
+    "padding_factor": 3.0,
+    "padding_m": 4.230000000000008,
+    "sample_weight": 116047571459086.69,
+    "source_flux_m2_s": 1.922568203107427e+18,
+    "thermal_trajectory_coverage_status": "NOT EVALUATED",
+    "upstream_gap_m": 1.4100000000000028,
+    "velocity_sampler_config": {
+      "normal_velocity": "ideal_maxwellian_flux",
+      "normalization": "eight_species_positive_flux",
+      "tangential_velocity": "Gaussian"
+    },
+    "velocity_sampler_id": "ideal_maxwellian_flux",
+    "velocity_sampler_source_sha256": {
+      "TPMC/physics/ideal_flux.py": "bd50cbc4cdb2846b01dd83f1f5110acda11f6095054f50eda7fa447ede5287b7",
+      "TPMC/physics/inflow.py": "d43bf847d1aac8cb3e705e41b41f4af0eb41fb66991488f49d375e42bec4962a"
+    },
+    "width_m": 9.859323819698785
+  },
+  "source_raw_triangle_labels": "D:\\TPMC\\data\\cases\\Av4_3244\\GNN_20270301_Av4_h350_a160_b200_idealflux_Pad3p00_N1600000_S101\\output\\gnn_dataset\\triangle_labels.jsonl",
+  "source_raw_triangle_sha256": "fa9e6f43d91e26997253ef5e4ac1a63847bb17b23c4b9108742caa5a2d24df82",
+  "status": "PASS",
+  "target_order": [
+    "Fx",
+    "Fy",
+    "Fz"
+  ],
+  "temperature_K": 868.0078125,
+  "training_run": false,
+  "triangle_count": 3244,
+  "triangle_labels_csv": "D:\\TPMC\\data\\cases\\Av4_3244\\GNN_20270301_Av4_h350_a160_b200_idealflux_Pad3p00_N1600000_S101\\output\\gnn_dataset\\triangle_labels.csv",
+  "triangle_labels_csv_sha256": "ffa25d17dc2df9407c5dfeaf35dfd583164d55a1d509f20f336826e225ede810"
+}

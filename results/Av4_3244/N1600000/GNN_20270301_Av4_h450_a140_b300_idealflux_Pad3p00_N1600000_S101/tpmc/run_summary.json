@@ -1,0 +1,142 @@
+{
+  "A_ref": 1.0,
+  "Cd": 1.62539705356502,
+  "Cl": 0.05903329950406486,
+  "Cmx": -0.0014061616531175533,
+  "Cmy": -0.06676020689348112,
+  "Cmz": -0.04120978326361737,
+  "Cx": 1.2934502464780886,
+  "Cy": 0.046579709311135926,
+  "Cy_body": 0.49215365611557993,
+  "Cz": -0.855769490088034,
+  "Drag": 4.537473286895675e-05,
+  "F_body_x": 3.6108075429633345e-05,
+  "F_body_y": 1.3739006495517515e-05,
+  "F_body_z": -2.3889739387050366e-05,
+  "Fx": 3.6108075429633345e-05,
+  "Fy": 1.3739006495517515e-05,
+  "Fz": -2.3889739387050366e-05,
+  "L_ref": 1.41,
+  "Lift": 1.6479789904226673e-06,
+  "Mx": -5.5348897692154235e-08,
+  "My": -2.627794502191158e-06,
+  "Mz": -1.622086673119599e-06,
+  "Side": 1.3003234271101766e-06,
+  "aerodynamic_coefficient_schema_version": "2.1",
+  "deprecated_legacy_body_axis_aerodynamic_names": {
+    "Cd_legacy": 1.2934502464780886,
+    "Cl_legacy": -0.855769490088034,
+    "Cy_legacy": 0.49215365611557993,
+    "F_drag_legacy": 3.6108075429633345e-05,
+    "F_lift_legacy": -2.3889739387050366e-05,
+    "F_side_legacy": 1.3739006495517515e-05,
+    "deprecated": true,
+    "reason": "Before schema 2.0, F_drag/F_side/F_lift and Cd/Cy/Cl were body-axis projections."
+  },
+  "force_coefficient_definitions": {
+    "body_axis": {
+      "Cx": "F_body_x / (q_inf * A_ref)",
+      "Cy_body": "F_body_y / (q_inf * A_ref)",
+      "Cz": "F_body_z / (q_inf * A_ref)"
+    },
+    "wind_axis": {
+      "Cd": "dot(F, e_D) / (q_inf * A_ref)",
+      "Cl": "dot(F, e_L) / (q_inf * A_ref)",
+      "Cy": "dot(F, e_S) / (q_inf * A_ref)",
+      "handedness": "cross(e_D, e_L) = e_S (ordered D-L-S is right handed)",
+      "lift_reference": "projection of body +Z (nadir) onto plane normal to e_D",
+      "side_reference": "e_S = e_D x e_L; at R0 this is +body Y",
+      "singular_lift_fallback": "project body +Y, then body +X if needed",
+      "sparta_side_sign_validation": "VERIFIED_AGAINST_SPARTA_V4_FORMAL_INPUT"
+    }
+  },
+  "gnn_dataset_export_status": "PASS",
+  "hit_count": 13534,
+  "moment_coefficient_definition": "Mx/My/Mz divided by q_inf * A_ref * L_ref",
+  "moment_coefficient_frame": "SATELLA body-fixed axes",
+  "particle_executor": "process",
+  "q_inf": 2.7916091498649713e-05,
+  "rng_strategy": "default_rng_seedsequence_spawn_per_chunk_v1",
+  "runtime": 165.69092917442322,
+  "source_plane": {
+    "area_m2": 90.96412286020173,
+    "axis1": [
+      0.0,
+      -0.8660254037844386,
+      -0.5
+    ],
+    "axis2": [
+      -0.6427876096865396,
+      0.38302222155948895,
+      -0.6634139481689383
+    ],
+    "center_m": [
+      -1.4914022343542022,
+      -0.5794202102415851,
+      1.0035852430709902
+    ],
+    "characteristic_length_m": 1.4100000000000028,
+    "geometry_coverage_status": "PASS",
+    "height_m": 9.39605645453057,
+    "normal": [
+      0.7660444431189779,
+      0.3213938048432698,
+      -0.5566703992264196
+    ],
+    "padding_factor": 3.0,
+    "padding_m": 4.230000000000008,
+    "sample_weight": 17419691095741.57,
+    "source_flux_m2_s": 3.064010829414675e+17,
+    "thermal_trajectory_coverage_status": "NOT EVALUATED",
+    "upstream_gap_m": 1.410000000000003,
+    "velocity_sampler_config": {
+      "normal_velocity": "ideal_maxwellian_flux",
+      "normalization": "eight_species_positive_flux",
+      "tangential_velocity": "Gaussian"
+    },
+    "velocity_sampler_id": "ideal_maxwellian_flux",
+    "velocity_sampler_source_sha256": {
+      "TPMC/physics/ideal_flux.py": "bd50cbc4cdb2846b01dd83f1f5110acda11f6095054f50eda7fa447ede5287b7",
+      "TPMC/physics/inflow.py": "d43bf847d1aac8cb3e705e41b41f4af0eb41fb66991488f49d375e42bec4962a"
+    },
+    "width_m": 9.681095819336084
+  },
+  "status": "PASS",
+  "surface_model_config": {
+    "accommodation": 1.0,
+    "effective_model": "diffuse",
+    "profile": "sparta_v4_uniform_diffuse",
+    "requested_model": "diffuse",
+    "scope": "all_mapped_and_default_surfaces",
+    "sparta_equivalent": "surf_collide satwall diffuse 300 1",
+    "wall_temperature_K": 300.0
+  },
+  "total_bounces": 13723,
+  "velocity_sampler": {
+    "config": {
+      "normal_velocity": "ideal_maxwellian_flux",
+      "normalization": "eight_species_positive_flux",
+      "tangential_velocity": "Gaussian"
+    },
+    "id": "ideal_maxwellian_flux",
+    "source_sha256": {
+      "TPMC/physics/ideal_flux.py": "bd50cbc4cdb2846b01dd83f1f5110acda11f6095054f50eda7fa447ede5287b7",
+      "TPMC/physics/inflow.py": "d43bf847d1aac8cb3e705e41b41f4af0eb41fb66991488f49d375e42bec4962a"
+    }
+  },
+  "wind_axis_drag_unit_vector": [
+    0.7660444431189779,
+    0.3213938048432698,
+    -0.5566703992264196
+  ],
+  "wind_axis_lift_unit_vector": [
+    0.5133226132381552,
+    0.21536440772154694,
+    0.8307334510088651
+  ],
+  "wind_axis_side_unit_vector": [
+    0.38687957545583423,
+    -0.9221302479016257,
+    0.0
+  ]
+}

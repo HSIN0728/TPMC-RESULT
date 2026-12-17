@@ -1,0 +1,39 @@
+{
+  "schema_version": "TPMC_UI_FORMAL_OUTPUT_CONTRACT_V1",
+  "status": "PASS",
+  "validated_at_utc": "2026-12-02T10:20:21.066236+00:00",
+  "case_path": "D:\\TPMC\\data\\cases\\Av4_3244\\GNN_20270301_Av4_h450_a140_b180_idealflux_Pad3p00_N1600000_S101",
+  "output_path": "D:\\TPMC\\data\\cases\\Av4_3244\\GNN_20270301_Av4_h450_a140_b180_idealflux_Pad3p00_N1600000_S101\\output\\tpmc",
+  "checks": {
+    "required_files": "PASS",
+    "case_identity": "PASS",
+    "geometry_alias": "PASS",
+    "geometry_id": "PASS",
+    "triangle_count": "PASS",
+    "stl_sha256": "PASS",
+    "altitude": "PASS",
+    "particle_count": "PASS",
+    "seed": "PASS",
+    "workers": "PASS",
+    "backend": "PASS",
+    "output_path": "PASS",
+    "solver_status": "PASS",
+    "finite_values": "PASS",
+    "production_root_protected": "PASS"
+  },
+  "missing_files": [],
+  "nonfinite_fields": [],
+  "canonical_files": {
+    "case_config_at_run.json": "7445a5a2f48eeb7faa2bec3fe5d83bf4426b2672579120e8b4130ceb92dc207a",
+    "run_manifest.json": "86fb35de32877ac0cc92c7ac8e25d12bb6410aeb6155b9b546849792f6f6805b",
+    "run_summary.json": "cef96cbe8cc090fb7be78d121d1559980cfee46ef5c92b39c0726bf458787541",
+    "force_moment.json": "8b86b16d051e3c3e5c4ca1d6f283697658da15a16261100665766885ca4e97a1"
+  },
+  "source_geometry_sha256": "94735a1dcf4a533fcecc90e1ee6ae9a10b83329fcf37a356e3a4939d8eafb9a4",
+  "particle_count": 1600000,
+  "seed": 101,
+  "workers": 8,
+  "backend": "bvh",
+  "triangle_count": 3244,
+  "provenance_contract": "UI case_config + run_manifest + run_summary + force_moment; no production-root writes"
+}

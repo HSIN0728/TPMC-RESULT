@@ -1,0 +1,788 @@
+{
+  "case_id": "44eaea4c758178b1",
+  "case_metadata": {
+    "A_ref": 1.0,
+    "Cd": 0.4607325317503955,
+    "Cl": -0.027750098832404174,
+    "Cmx": 0.0008127849888732479,
+    "Cmy": 0.022183353079950993,
+    "Cmz": -0.0038126307182738905,
+    "Cx": -0.11444794269826539,
+    "Cy": -0.02175779521950385,
+    "Cy_body": 0.08217189168505289,
+    "Cz": 0.4400765661566016,
+    "Drag": 8.95263660508104e-05,
+    "F_body_x": -2.22387344189491e-05,
+    "F_body_y": 1.596707492335063e-05,
+    "F_body_z": 8.551264136360993e-05,
+    "F_drag": 8.95263660508104e-05,
+    "F_lift": -5.392207701456388e-06,
+    "F_side": -4.227824616333274e-06,
+    "Fx": -2.22387344189491e-05,
+    "Fy": 1.596707492335063e-05,
+    "Fz": 8.551264136360993e-05,
+    "L_ref": 1.41,
+    "Lift": -5.392207701456388e-06,
+    "Mx": 2.2268802570291908e-07,
+    "My": 6.0778276770259505e-06,
+    "Mz": -1.0445901671531964e-06,
+    "Side": -4.227824616333274e-06,
+    "T_inf": 868.0078125,
+    "aerodynamic_coefficient_schema_version": "2.1",
+    "atm_source": "manual",
+    "atmosphere_model": "manual",
+    "attitude_metadata": {
+      "attitude_convention": {
+        "body_to_reference": "Rz(yaw) @ Ry(pitch) @ Rx(roll)",
+        "freestream_reference_m_s": [
+          -7600.0,
+          0.0,
+          0.0
+        ],
+        "reference_to_body": "Rx(-roll) @ Ry(-pitch) @ Rz(-yaw)"
+      },
+      "attitude_representation": "rotated_geometry",
+      "physical_attitude": {
+        "pitch_deg": 0.0,
+        "roll_deg": 0.0,
+        "yaw_deg": 0.0
+      },
+      "runtime_freestream_vector_m_s": [
+        -1319.726150268671,
+        1299.6765446375416,
+        7370.831958986451
+      ],
+      "runtime_geometry_transform": {
+        "rotation_deg": {
+          "pitch_deg": 0.0,
+          "roll_deg": 0.0,
+          "yaw_deg": 0.0
+        },
+        "rotation_matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "attitude_representation": "rotated_geometry",
+    "avg_bounces_per_hit": 1.2393850658857979,
+    "bbox_x": 0.3630000000002398,
+    "bbox_y": 1.4099999999999997,
+    "bbox_z": 1.4100000000000028,
+    "canonical_triangle_record_count": 3244,
+    "canonical_triangle_unique_id_count": 3244,
+    "canonical_triangle_zero_hit_count": 2130,
+    "char_length": 1.4100000000000028,
+    "component_force": {
+      "body": [
+        -2.596719455547812e-06,
+        2.9178872131329365e-06,
+        1.5786619142056906e-05
+      ],
+      "sailWall": [
+        -1.7681647144021146e-05,
+        1.0001641992014776e-05,
+        5.65248162349825e-05
+      ],
+      "solar": [
+        -1.9603678193801447e-06,
+        3.0475457182029225e-06,
+        1.3201205986570577e-05
+      ]
+    },
+    "component_moment": {
+      "body": [
+        3.5108819868864803e-08,
+        -6.587060698148398e-07,
+        1.241291955323274e-07
+      ],
+      "sailWall": [
+        1.1767088569880269e-07,
+        7.326061549215511e-06,
+        -1.2995673603013775e-06
+      ],
+      "solar": [
+        6.990832013525174e-08,
+        -5.895278023747202e-07,
+        1.308479976158531e-07
+      ]
+    },
+    "default_surface_name": "default",
+    "density_normalization_authority": "native_atmosphere",
+    "deprecated_legacy_body_axis_aerodynamic_names": {
+      "Cd_legacy": -0.11444794269826539,
+      "Cl_legacy": 0.4400765661566016,
+      "Cy_legacy": 0.08217189168505289,
+      "F_drag_legacy": -2.22387344189491e-05,
+      "F_lift_legacy": 8.551264136360993e-05,
+      "F_side_legacy": 1.596707492335063e-05,
+      "deprecated": true,
+      "reason": "Before schema 2.0, F_drag/F_side/F_lift and Cd/Cy/Cl were body-axis projections."
+    },
+    "eps_shift": 1.4100000000000028e-06,
+    "exoT_inf": 868.0078125,
+    "force_coefficient_definitions": {
+      "body_axis": {
+        "Cx": "F_body_x / (q_inf * A_ref)",
+        "Cy_body": "F_body_y / (q_inf * A_ref)",
+        "Cz": "F_body_z / (q_inf * A_ref)"
+      },
+      "wind_axis": {
+        "Cd": "dot(F, e_D) / (q_inf * A_ref)",
+        "Cl": "dot(F, e_L) / (q_inf * A_ref)",
+        "Cy": "dot(F, e_S) / (q_inf * A_ref)",
+        "handedness": "cross(e_D, e_L) = e_S (ordered D-L-S is right handed)",
+        "lift_reference": "projection of body +Z (nadir) onto plane normal to e_D",
+        "side_reference": "e_S = e_D x e_L; at R0 this is +body Y",
+        "singular_lift_fallback": "project body +Y, then body +X if needed",
+        "sparta_side_sign_validation": "VERIFIED_AGAINST_SPARTA_V4_FORMAL_INPUT"
+      }
+    },
+    "geometry_face_count": 3244,
+    "hit_count": 4098,
+    "hit_ratio": 0.00256125,
+    "intersection_backend": "bvh",
+    "max_bounces": 10,
+    "mean_molecular_mass_kg": 2.659725323750162e-26,
+    "moment_coefficient_definition": "Mx/My/Mz divided by q_inf * A_ref * L_ref",
+    "moment_coefficient_frame": "SATELLA body-fixed axes",
+    "n_Ar": 912525824.0,
+    "n_H": 152828166144.0,
+    "n_He": 8591473377280.0,
+    "n_N": 3031555899392.0,
+    "n_N2": 9128810381312.0,
+    "n_NO": 5657270272.0,
+    "n_O": 231689057992704.0,
+    "n_O2": 369168613376.0,
+    "n_particles": 1600000,
+    "n_workers": 8,
+    "native_atmosphere_source": "manual",
+    "native_species_number_density_m3": {
+      "Ar": 912525824.0,
+      "H": 152828166144.0,
+      "He": 8591473377280.0,
+      "N": 3031555899392.0,
+      "N2": 9128810381312.0,
+      "NO": 5657270272.0,
+      "O": 231689057992704.0,
+      "O2": 369168613376.0
+    },
+    "particle_executor": "process",
+    "physical_attitude_pitch_deg": 0.0,
+    "physical_attitude_roll_deg": 0.0,
+    "physical_attitude_yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "q_inf": 0.00019431309899191538,
+    "research_diagnostics": {
+      "component_loads": {
+        "force_N": {
+          "body": [
+            -2.596719455547812e-06,
+            2.9178872131329365e-06,
+            1.5786619142056906e-05
+          ],
+          "sailWall": [
+            -1.7681647144021146e-05,
+            1.0001641992014776e-05,
+            5.65248162349825e-05
+          ],
+          "solar": [
+            -1.9603678193801447e-06,
+            3.0475457182029225e-06,
+            1.3201205986570577e-05
+          ]
+        },
+        "force_closure_status": "PASS",
+        "moment_Nm": {
+          "body": [
+            3.5108819868864803e-08,
+            -6.587060698148398e-07,
+            1.241291955323274e-07
+          ],
+          "sailWall": [
+            1.1767088569880269e-07,
+            7.326061549215511e-06,
+            -1.2995673603013775e-06
+          ],
+          "solar": [
+            6.990832013525174e-08,
+            -5.895278023747202e-07,
+            1.308479976158531e-07
+          ]
+        },
+        "moment_closure_status": "PASS"
+      },
+      "particle_diagnostics": {
+        "bounce_count_histogram": {
+          "0": 1595902,
+          "1": 3423,
+          "10": 1,
+          "2": 484,
+          "3": 123,
+          "4": 46,
+          "5": 10,
+          "6": 6,
+          "7": 2,
+          "8": 2,
+          "9": 1
+        },
+        "hit_particle_count": 4098,
+        "hit_ratio": 0.00256125,
+        "launched_particle_count": 1600000,
+        "max_bounces": 10,
+        "max_bounces_reached_count": 1,
+        "normal_escape_count": 1599999,
+        "statistical_unit": "launched_source_particle_complete_trajectory",
+        "termination_reason_counts": {
+          "max_bounces_reached": 1,
+          "normal_escape": 1599999
+        },
+        "total_surface_interactions": 5079,
+        "zero_hit_particle_count": 1595902
+      },
+      "schema_version": "TPMC_RESEARCH_DIAGNOSTICS_V1",
+      "source_plane_diagnostics": {
+        "area_m2": 87.70158750376213,
+        "axis1": [
+          0.0,
+          0.9848077530122081,
+          -0.17364817766693044
+        ],
+        "axis2": [
+          -0.9848077530122081,
+          -0.030153689607045835,
+          -0.17101007166283444
+        ],
+        "center_m": [
+          0.3531434150908388,
+          -0.35500681328512784,
+          -2.0133436860240392
+        ],
+        "characteristic_length_m": 1.4100000000000028,
+        "geometry_coverage_status": "PASS",
+        "height_m": 8.904999199534572,
+        "normal": [
+          -0.17364817766693041,
+          0.17101007166283444,
+          0.9698463103929542
+        ],
+        "padding_factor": 3.0,
+        "padding_m": 4.230000000000008,
+        "plane_area_m2": 87.70158750376213,
+        "plane_normal": [
+          -0.17364817766693041,
+          0.17101007166283444,
+          0.9698463103929542
+        ],
+        "sample_weight": 105382677185485.44,
+        "source_flux_m2_s": 1.9225682031074268e+18,
+        "thermal_trajectory_coverage_status": "NOT EVALUATED",
+        "upstream_gap_m": 1.4100000000000026,
+        "velocity_sampler_config": {
+          "normal_velocity": "ideal_maxwellian_flux",
+          "normalization": "eight_species_positive_flux",
+          "tangential_velocity": "Gaussian"
+        },
+        "velocity_sampler_id": "ideal_maxwellian_flux",
+        "velocity_sampler_source_sha256": {
+          "TPMC/physics/ideal_flux.py": "bd50cbc4cdb2846b01dd83f1f5110acda11f6095054f50eda7fa447ede5287b7",
+          "TPMC/physics/inflow.py": "d43bf847d1aac8cb3e705e41b41f4af0eb41fb66991488f49d375e42bec4962a"
+        },
+        "width_m": 9.848578931747229
+      },
+      "species_diagnostics": {
+        "Ar": {
+          "force_N": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hit_count": 0,
+          "incident_flux_probability": 3.6072562997716882e-06,
+          "launched_count": 4,
+          "moment_Nm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "surface_interaction_count": 0
+        },
+        "H": {
+          "force_N": [
+            3.732746116973667e-10,
+            1.3784984055206965e-09,
+            6.383484825386359e-09
+          ],
+          "hit_count": 4,
+          "incident_flux_probability": 0.0006042797513598446,
+          "launched_count": 1015,
+          "moment_Nm": [
+            8.471294874257581e-11,
+            -3.437362584504223e-10,
+            -9.59797280810748e-10
+          ],
+          "surface_interaction_count": 4
+        },
+        "He": {
+          "force_N": [
+            -2.675912525620014e-07,
+            1.7770834519975083e-07,
+            8.735501406426416e-07
+          ],
+          "hit_count": 166,
+          "incident_flux_probability": 0.03396248704012516,
+          "launched_count": 54603,
+          "moment_Nm": [
+            -7.398401742549445e-09,
+            6.451138822937608e-08,
+            -1.0277971159192778e-08
+          ],
+          "surface_interaction_count": 208
+        },
+        "N": {
+          "force_N": [
+            -2.703272765304007e-07,
+            1.9745243140236893e-07,
+            9.996594039887985e-07
+          ],
+          "hit_count": 55,
+          "incident_flux_probability": 0.011983879062464557,
+          "launched_count": 19235,
+          "moment_Nm": [
+            -2.7229154035260785e-08,
+            6.61381111008393e-08,
+            -1.2202275917346198e-08
+          ],
+          "surface_interaction_count": 73
+        },
+        "N2": {
+          "force_N": [
+            -1.273820858181268e-06,
+            1.0341502733461819e-06,
+            5.435469145119232e-06
+          ],
+          "hit_count": 150,
+          "incident_flux_probability": 0.03608660477471474,
+          "launched_count": 57915,
+          "moment_Nm": [
+            5.448925385483002e-08,
+            3.9233439724041493e-07,
+            -7.18213034311836e-08
+          ],
+          "surface_interaction_count": 187
+        },
+        "NO": {
+          "force_N": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hit_count": 0,
+          "incident_flux_probability": 2.2363448015892088e-05,
+          "launched_count": 32,
+          "moment_Nm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "surface_interaction_count": 0
+        },
+        "O": {
+          "force_N": [
+            -2.0393562439868933e-05,
+            1.4515910356636995e-05,
+            7.80200175762487e-05
+          ],
+          "hit_count": 3719,
+          "incident_flux_probability": 0.9158774382612426,
+          "launched_count": 1464966,
+          "moment_Nm": [
+            2.528195608585866e-07,
+            5.536134841559616e-06,
+            -9.333467797700951e-07
+          ],
+          "surface_interaction_count": 4603
+        },
+        "O2": {
+          "force_N": [
+            -3.380586641821446e-08,
+            4.047501835980929e-08,
+            1.77561612785213e-07
+          ],
+          "hit_count": 4,
+          "incident_flux_probability": 0.0014593404057774422,
+          "launched_count": 2230,
+          "moment_Nm": [
+            -5.007794618142958e-08,
+            1.9052675154157393e-08,
+            -1.5982039594566995e-08
+          ],
+          "surface_interaction_count": 4
+        }
+      },
+      "species_load_closure": {
+        "force_status": "PASS",
+        "force_sum_N": [
+          -2.223873441894912e-05,
+          1.596707492335063e-05,
+          8.551264136360997e-05
+        ],
+        "moment_status": "PASS",
+        "moment_sum_Nm": [
+          2.2268802570291937e-07,
+          6.077827677025953e-06,
+          -1.0445901671531956e-06
+        ]
+      },
+      "statistical_quality": {
+        "covariance_of_total_estimate": [
+          [
+            1.4322744627009002e-13,
+            -8.906504788918087e-14,
+            -4.792285637711417e-13,
+            -1.09252004795263e-15,
+            -3.93700287898649e-14,
+            6.704270099544011e-15
+          ],
+          [
+            -8.906504788918087e-14,
+            8.475391030267974e-14,
+            3.4756425440881305e-13,
+            -1.1493666953698067e-15,
+            2.330662061446917e-14,
+            -5.960200450593642e-15
+          ],
+          [
+            -4.792285637711417e-13,
+            3.4756425440881305e-13,
+            1.879405940069155e-12,
+            4.19270636914706e-15,
+            1.308194753036766e-13,
+            -2.2717030360057566e-14
+          ],
+          [
+            -1.09252004795263e-15,
+            -1.1493666953698067e-15,
+            4.19270636914706e-15,
+            1.2396980944042392e-13,
+            6.987115709917924e-15,
+            3.335305647243393e-14
+          ],
+          [
+            -3.93700287898649e-14,
+            2.330662061446917e-14,
+            1.308194753036766e-13,
+            6.987115709917924e-15,
+            3.4135133646010406e-14,
+            -4.016755353386751e-15
+          ],
+          [
+            6.704270099544011e-15,
+            -5.960200450593642e-15,
+            -2.2717030360057566e-14,
+            3.335305647243393e-14,
+            -4.016755353386751e-15,
+            1.1566193726519664e-14
+          ]
+        ],
+        "covariance_units": "mixed by wrench_order: N^2, N*Nm, Nm^2",
+        "limitations": [
+          "Does not include physical-model or atmosphere bias.",
+          "Normal 95% intervals are asymptotic; finite-run systematic errors are not represented.",
+          "Each observation is one complete source-particle trajectory; reflections are not independent samples."
+        ],
+        "normal_95_ci_of_total": [
+          [
+            -2.2980504300779833e-05,
+            -2.1496964537118367e-05
+          ],
+          [
+            1.5396469436329364e-05,
+            1.6537680410371896e-05
+          ],
+          [
+            8.282564939127923e-05,
+            8.819963333594063e-05
+          ],
+          [
+            -4.674151694399034e-07,
+            9.127912208457415e-07
+          ],
+          [
+            5.715704038727491e-06,
+            6.43995131532441e-06
+          ],
+          [
+            -1.2553807974473295e-06,
+            -8.337995368590632e-07
+          ]
+        ],
+        "relative_standard_error_pct": [
+          1.7017785914100327,
+          1.823284789967939,
+          1.6031714723534372,
+          158.11064191629228,
+          3.0398518703305406,
+          10.295543968126777
+        ],
+        "sample_count": 1600000,
+        "sampling_uncertainty_only": true,
+        "standard_error_of_total": [
+          3.7845402134221013e-07,
+          2.91125248480237e-07,
+          1.3709142715972998e-06,
+          3.520934669096033e-07,
+          1.847569583155406e-07,
+          1.0754623994598632e-07
+        ],
+        "status": "ESTIMATED_NORMAL_APPROXIMATION",
+        "wrench_order": [
+          "Fx",
+          "Fy",
+          "Fz",
+          "Mx",
+          "My",
+          "Mz"
+        ]
+      }
+    },
+    "resolved_species_mass_kg": {
+      "Ar": 6.63e-26,
+      "H": 1.67e-27,
+      "He": 6.65e-27,
+      "N": 2.325e-26,
+      "N2": 4.65e-26,
+      "NO": 4.985e-26,
+      "O": 2.657e-26,
+      "O2": 5.312e-26
+    },
+    "resolved_species_number_density_m3": {
+      "Ar": 912525824.0,
+      "H": 152828166144.0,
+      "He": 8591473377280.0,
+      "N": 3031555899392.0,
+      "N2": 9128810381312.0,
+      "NO": 5657270272.0,
+      "O": 231689057992704.0,
+      "O2": 369168613376.0
+    },
+    "resolved_species_number_fraction": {
+      "Ar": 3.6072568157224834e-06,
+      "H": 0.0006041368139487437,
+      "He": 0.033962491890302426,
+      "N": 0.011983880776535148,
+      "N2": 0.0360866099362311,
+      "NO": 2.2363451214566598e-05,
+      "O": 0.9158775692604434,
+      "O2": 0.0014593406145088934
+    },
+    "rho_inf": 6.728292901382114e-12,
+    "rho_native_kg_m3": 6.728292901382114e-12,
+    "rho_resolved_kg_m3": 6.728292901382114e-12,
+    "rng_strategy": "default_rng_seedsequence_spawn_per_chunk_v1",
+    "roll_deg": 0.0,
+    "runtime_freestream_vector_m_s": [
+      -1319.726150268671,
+      1299.6765446375416,
+      7370.831958986451
+    ],
+    "runtime_freestream_x_m_s": -1319.726150268671,
+    "runtime_freestream_y_m_s": 1299.6765446375416,
+    "runtime_freestream_z_m_s": 7370.831958986451,
+    "runtime_geometry_pitch_deg": 0.0,
+    "runtime_geometry_roll_deg": 0.0,
+    "runtime_geometry_translation_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "runtime_geometry_yaw_deg": 0.0,
+    "sample_weight": 105382677185485.44,
+    "scale_factor": 1.0,
+    "seed": 101,
+    "selected_alt_km": 350.0,
+    "selected_lat_deg": 23.0,
+    "selected_lon_deg": 120.2,
+    "solver_mode": "tpmc",
+    "source_area": 87.70158750376213,
+    "source_plane": {
+      "area_m2": 87.70158750376213,
+      "axis1": [
+        0.0,
+        0.9848077530122081,
+        -0.17364817766693044
+      ],
+      "axis2": [
+        -0.9848077530122081,
+        -0.030153689607045835,
+        -0.17101007166283444
+      ],
+      "center_m": [
+        0.3531434150908388,
+        -0.35500681328512784,
+        -2.0133436860240392
+      ],
+      "characteristic_length_m": 1.4100000000000028,
+      "geometry_coverage_status": "PASS",
+      "height_m": 8.904999199534572,
+      "normal": [
+        -0.17364817766693041,
+        0.17101007166283444,
+        0.9698463103929542
+      ],
+      "padding_factor": 3.0,
+      "padding_m": 4.230000000000008,
+      "sample_weight": 105382677185485.44,
+      "source_flux_m2_s": 1.9225682031074268e+18,
+      "thermal_trajectory_coverage_status": "NOT EVALUATED",
+      "upstream_gap_m": 1.4100000000000026,
+      "velocity_sampler_config": {
+        "normal_velocity": "ideal_maxwellian_flux",
+        "normalization": "eight_species_positive_flux",
+        "tangential_velocity": "Gaussian"
+      },
+      "velocity_sampler_id": "ideal_maxwellian_flux",
+      "velocity_sampler_source_sha256": {
+        "TPMC/physics/ideal_flux.py": "bd50cbc4cdb2846b01dd83f1f5110acda11f6095054f50eda7fa447ede5287b7",
+        "TPMC/physics/inflow.py": "d43bf847d1aac8cb3e705e41b41f4af0eb41fb66991488f49d375e42bec4962a"
+      },
+      "width_m": 9.848578931747229
+    },
+    "source_plane_coverage_pass": true,
+    "source_plane_normal_alignment": 1.0,
+    "source_plane_upstream_gap_m": 1.4100000000000026,
+    "source_plane_validation": {
+      "area_m2": 87.70158750376213,
+      "coverage_pass": true,
+      "half_height_m": 4.452499599767286,
+      "half_width_m": 4.924289465873614,
+      "max_axis1_extent_m": 0.6942894658736056,
+      "max_axis2_extent_m": 0.22249959976727757,
+      "normal_alignment": 1.0,
+      "upstream_gap_m": 1.4100000000000026
+    },
+    "species_density_authority": "case_config",
+    "species_density_source": "case_config",
+    "species_flux_probability": {
+      "Ar": 3.6072562997716882e-06,
+      "H": 0.0006042797513598446,
+      "He": 0.03396248704012516,
+      "N": 0.011983879062464557,
+      "N2": 0.03608660477471474,
+      "NO": 2.2363448015892088e-05,
+      "O": 0.9158774382612426,
+      "O2": 0.0014593404057774422
+    },
+    "species_incident_flux_m2_s": {
+      "Ar": 6935196262400.0,
+      "H": 1161769035746099.0,
+      "He": 6.52951976817927e+16,
+      "N": 2.30398248353792e+16,
+      "N2": 6.93789588979712e+16,
+      "NO": 42995254067200.0,
+      "O": 1.7608368407445504e+18,
+      "O2": 2805681461657600.0
+    },
+    "species_mass_authority": "case_config",
+    "species_mass_source": "case_config",
+    "species_mean_flux_speed_m_s": {
+      "Ar": 7600.0,
+      "H": 7601.799230198444,
+      "He": 7600.000001683612,
+      "N": 7600.0,
+      "N2": 7600.0,
+      "NO": 7600.0,
+      "O": 7600.0,
+      "O2": 7600.0
+    },
+    "stl_path": "D:\\TPMC\\data\\geometry\\Av4_3244\\source\\satellite.stl",
+    "strict_species_masses": true,
+    "surface_counts": "{'drag_sail': 1960, 'solar_panel': 136, 'body': 1148}",
+    "surface_model_config": {
+      "accommodation": 1.0,
+      "effective_model": "diffuse",
+      "profile": "sparta_v4_uniform_diffuse",
+      "requested_model": "diffuse",
+      "scope": "all_mapped_and_default_surfaces",
+      "sparta_equivalent": "surf_collide satwall diffuse 300 1",
+      "wall_temperature_K": 300.0
+    },
+    "target_alt_km": 350.0,
+    "target_lat_deg": 23.0,
+    "target_lon_deg": 120.2,
+    "total_bounces": 5079,
+    "total_incident_flux_m2_s": 1.9225682031074268e+18,
+    "total_number_density_m3": 252969464226304.0,
+    "wind_axis_drag_unit_vector": [
+      -0.17364817766693041,
+      0.17101007166283444,
+      0.9698463103929542
+    ],
+    "wind_axis_lift_unit_vector": [
+      0.6910138408297055,
+      -0.680515787887838,
+      0.24371732440918822
+    ],
+    "wind_axis_side_unit_vector": [
+      0.7016738431598634,
+      0.7124982932086696,
+      0.0
+    ],
+    "workspace_phase": "1",
+    "yaw_deg": 0.0
+  },
+  "component_counts": {
+    "body": 1148,
+    "sailWall": 1960,
+    "solar": 136
+  },
+  "dataset_artifact": {
+    "record_count": 3244,
+    "triangle_labels_jsonl_filename": "triangle_labels.jsonl",
+    "triangle_labels_jsonl_sha256": "db6c3b630e149ad2fe0223b1ad8322c487be5561cfed956d5e690fd62ff92d3d"
+  },
+  "dataset_type": "triangle_dataset",
+  "geometry_id": "satella-v3-adcs-curvature-A-v4",
+  "hit_triangle_count": 1114,
+  "provenance": {
+    "code_version_provenance_status": "verified_semantic_sidecar",
+    "geometry_contract_sha256": null,
+    "mapped_stl_sha256": "94735a1dcf4a533fcecc90e1ee6ae9a10b83329fcf37a356e3a4939d8eafb9a4",
+    "platform": null,
+    "python_version": null,
+    "run_config_sha256": null,
+    "semantic_mapping_sha256": "9a76adc23b34bebb80449513d8ac53b3ad45cd20577db7e264b22f73bb7871d3",
+    "solver_mode": "tpmc_batch_canonical_triangle_export",
+    "source_manifest_sha256": null,
+    "stl_facet_identity_jsonl_sha256": null,
+    "surface_identity_manifest_sha256": null,
+    "surface_nodes_jsonl_sha256": null,
+    "surface_triangles_jsonl_sha256": null,
+    "tpmc_git_branch": null,
+    "tpmc_git_dirty": null,
+    "tpmc_git_sha": null,
+    "tpmc_git_tag": null,
+    "workflow_publication_sha256": null
+  },
+  "schema_version": 1,
+  "triangle_count": 3244,
+  "zero_hit_count": 2130
+}

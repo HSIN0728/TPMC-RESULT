@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "result_only": true,
+  "geometry_alias": "Av4_3244",
+  "case_name": "GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101",
+  "particle_count": 1600000,
+  "result_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101",
+  "source_case_path": "D:\\TPMC\\data\\cases\\Av4_3244\\GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101",
+  "files": [
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/gnn_dataset/gnn_dataset_manifest.json",
+      "sha256": "99fe91d343e2ac38efc6772e51eac6bb290c6ddb0d65a15946da9752182e32d1",
+      "bytes": 3274
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/gnn_dataset/sample_manifest.json",
+      "sha256": "99fe91d343e2ac38efc6772e51eac6bb290c6ddb0d65a15946da9752182e32d1",
+      "bytes": 3274
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/gnn_dataset/triangle_dataset_manifest.json",
+      "sha256": "bbe854b6a221c0c19493b6720d4ce7c0bc02c06c75d6c29e3aa0d71d81a74f5c",
+      "bytes": 23910
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/gnn_dataset/triangle_labels.csv",
+      "sha256": "0006c698c27e1a8a6ced37367a340ef448bf4a0ab9861045c32859fade4f0ef8",
+      "bytes": 1379027
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/gnn_dataset/triangle_labels.jsonl",
+      "sha256": "85bbca851431c130673644a32d9aade56f2efb4b1b034bd788b0e06ec058fd17",
+      "bytes": 2134564
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/case_check.json",
+      "sha256": "b39a7f1d33f9dd27e4074d1b7831fccdf3c7fdbf3d140b876886ed741cabe15a",
+      "bytes": 3043
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/case_config_at_run.json",
+      "sha256": "3d26df87cd1b63a86a0c6768d4b71e4c849a500a1b50b7fa71da21a5f3c6324a",
+      "bytes": 5683
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/completion.json",
+      "sha256": "3008bbba35d393de9dee541d8168ab0d1a83dd1cd34036ed209b6ba3d1e20352",
+      "bytes": 690
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/force_moment.json",
+      "sha256": "3ed040ef26aebdd11b32b86f038bbb02d8ce7ff5677eeb43e1a9828131fb10e8",
+      "bytes": 463
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/formal_ui_audit.json",
+      "sha256": "b35abb20ecdb31bdd04c3edb71c58699d902452d2237e43f0dc548558985a09d",
+      "bytes": 1628
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/research_diagnostics.json",
+      "sha256": "b696915e937817f5157a67a1db0e8a029665dcf70d467bd61c2f8ab9409f7b12",
+      "bytes": 16152
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/run_manifest.json",
+      "sha256": "78d115539326bdf0fa4dd3c2703518293f79f510358ddf8e17608c6d3c17557d",
+      "bytes": 23798
+    },
+    {
+      "relative_path": "results/Av4_3244/N1600000/GNN_20270301_Av4_h350_a100_b280_idealflux_Pad3p00_N1600000_S101/tpmc/run_summary.json",
+      "sha256": "78cedea862723f84b20da8563ebba14b909dea9c2e2c86397a8e3da5f3425161",
+      "bytes": 4950
+    }
+  ]
+}
